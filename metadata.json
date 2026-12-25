@@ -1,0 +1,6 @@
+{
+  "name": "CiptaGram",
+  "description": "Studio konten Instagram berbasis DNA brand dengan riset pasar terverifikasi, storyboard 10+ scene, prompt Google Flow Agent, dan Remotion Video Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
